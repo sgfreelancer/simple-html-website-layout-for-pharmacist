@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CityCare Pharmacy</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background: #f4f8fb;
+}
+
+header {
+    background: #0a7cff;
+    color: white;
+    padding: 15px 0;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    overflow: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: #e6f2ff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #0a7cff;
+}
+
+.section {
+    padding: 50px 0;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0a7cff;
+}
+
+.services, .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button {
+    background: #0a7cff;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 5px;
+}
+
+footer {
+    background: #0a7cff;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h2>CityCare Pharmacy</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Your Trusted Healthcare Partner</h1>
+        <p>Providing quality medicines and professional pharmacy services.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>About Our Pharmacist</h2>
+        <p style="text-align:center; max-width:700px; margin:auto;">
+            Our licensed pharmacist ensures safe dispensing of medicines, expert consultation, 
+            and personalized healthcare support for all patients.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Prescription Filling</h3>
+                <p>Accurate and quick prescription dispensing services.</p>
+            </div>
+            <div class="card">
+                <h3>Health Consultation</h3>
+                <p>Professional advice on medication and wellness.</p>
+            </div>
+            <div class="card">
+                <h3>Medical Supplies</h3>
+                <p>Wide range of healthcare and wellness products.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Popular Medicines</h2>
+        <div class="products">
+            <div class="card">
+                <h3>Pain Relief</h3>
+                <p>Effective medications for pain management.</p>
+            </div>
+            <div class="card">
+                <h3>Vitamins & Supplements</h3>
+                <p>Boost immunity and overall health.</p>
+            </div>
+            <div class="card">
+                <h3>Diabetes Care</h3>
+                <p>Reliable diabetic medications and monitoring supplies.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-form">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button>Send Message</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 CityCare Pharmacy | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
